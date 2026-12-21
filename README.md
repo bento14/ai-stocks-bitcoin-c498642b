@@ -5,3 +5,9 @@ Entry for make.fun `u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c4986
 a committed call on whether AI stocks or Bitcoin outperform over the
 next 12 months, and why. Candidates and the head-to-head gate are in
 `CANDIDATES.md`.
+
+![make.fun](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b.svg)
+![rank](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/bento14/ai-stocks-bitcoin-c498642b/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/bento14/ai-stocks-bitcoin-c498642b/reward.svg)
+
+Bounty: https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b
